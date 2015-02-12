@@ -1,3 +1,3 @@
-Welcome to the fmxj wiki!
+2/12/2015 - Added resultClass argument to postQueryFMS() function so we can define the objects we want in the result instead of being defined by the target Layout. Does the creation write from the XML so we don't have to transform the objects again.
 
 2/11/2015 - Cleaned up a lot of typos in the demo files and read me. Will start looking at passing the postQueryFMS() function an object argument to define the "class" of the objects created in the array as an alternative to having them defined by the layout specified in the query. Will be helpful for making objects ready for libraries looking for a specific class of object. For us ([Dayback](http://dayback.com/)), we'll start with the full calendar event object. Hoping to knock that out this week.
